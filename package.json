@@ -22,7 +22,7 @@
     "i18next-browser-languagedetector": "^8.3.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-error-boundary": "^6.1.6",
+    "react-error-boundary": "^6.1.7",
     "react-i18next": "^18.0.3",
     "sonner": "^2.0.8",
     "tslib": "^2.9.1",
